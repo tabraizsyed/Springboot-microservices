@@ -1,0 +1,10 @@
+Employee Upload Test File
+-------------------------
+This file is used to test single file upload
+via Spring Boot REST API.
+
+Uploaded by: Postman
+Service: Employee Service
+Date: 2026-01-15
+
+End of file.
